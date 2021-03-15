@@ -25,7 +25,7 @@ https://www.boardgameatlas.com/api/docs.
 O modelo de domínio é formado pelas entidades: `Category`, `Game` e `Artist` e obedece à
 especificação apresentada no diagrama de classes seguinte:
 
-<img src="assets/model.png" width="800px"/> 
+![](https://github.com/Jpflorentino/Modelacao-Pradoes-Desenho/blob/master/assets/model.png)
 
 As classes do modelo de domínio estão implementadas no módulo **boardstar-lazy**.
 Todas as relações entre as entidades de domínio são mantidas de forma **lazy**.
@@ -34,7 +34,7 @@ A instanciação e navegação dos objectos de domínio é feita por
 `BoardstarService` que recorre à classe `BgaWebApi` para realizar os pedidos à
 Web Api de Board Game Atlas.
  
-<img src="assets/service.png" width="800px"/> 
+![](https://github.com/Jpflorentino/Modelacao-Pradoes-Desenho/blob/master/assets/service.png)
 
 ## 1. **util** `LazyQueries`
 
